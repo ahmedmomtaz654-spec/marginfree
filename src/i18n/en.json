@@ -1,0 +1,158 @@
+{
+  "brand": "MARGINFREE — سعر الصافي",
+  "common": {
+    "close": "Close",
+    "viewAll": "View all"
+  },
+  "lang": {
+    "switchTo": "العربية",
+    "switchLabel": "Switch to Arabic"
+  },
+  "demo": {
+    "prices": "Demo prices — not official store prices.",
+    "banner": "Demo prices — not official store prices.",
+    "hero": "Prices shown are demo prices, not official store prices.",
+    "footer": "This is an informational website. Products, prices and offers shown are demo content, not verified by the store. The cart is for demonstration only.",
+    "photos": "Images are illustrative and may not match the actual product."
+  },
+  "nav": {
+    "label": "Main navigation",
+    "menu": "Menu",
+    "home": "Home",
+    "products": "Products",
+    "offers": "Offers",
+    "about": "About",
+    "contact": "Contact",
+    "cart": "Cart"
+  },
+  "search": {
+    "label": "Search for a product",
+    "placeholder": "Search for a product…",
+    "submit": "Search"
+  },
+  "social": {
+    "tiktok": "TikTok",
+    "snapchat": "Snapchat"
+  },
+  "hero": {
+    "title": "MARGINFREE — Tabuk's Hypermarket",
+    "subtitle": "Household, grocery, toys, clothing and more under one roof, on Old Airport Street.",
+    "cta": "Browse products",
+    "cta2": "See offers"
+  },
+  "home": {
+    "categoriesTitle": "Shop by department",
+    "categoriesSub": "Demo departments based on the product types seen in the store.",
+    "featuredTitle": "Featured products",
+    "featuredSub": "Samples from the demo catalog.",
+    "offersTitle": "Featured offers",
+    "offersSub": "Demo offers until the store confirms its real ones.",
+    "aboutTitle": "Shop in a large, well-organized store",
+    "aboutText": "MARGINFREE (سعر الصافي) is a hypermarket in Tabuk with wide aisles, many departments and several checkout points. Visit the store to see the products in person.",
+    "aboutCta": "About the store",
+    "galleryTitle": "Inside the store",
+    "gallerySub": "The storefront, aisles and shelves inside the store.",
+    "locationTitle": "Visit us in Tabuk",
+    "socialTitle": "Follow us on social media",
+    "socialSub": "The store's official accounts. They open in a new tab."
+  },
+  "photos": {
+    "storeAlt": "Store photo (placeholder)",
+    "placeholder": "Add a store photo here"
+  },
+  "gallery": {
+    "g1": "Storefront and opening event",
+    "g2": "Aisles and shelves",
+    "g3": "Assorted products",
+    "g4": "Open shopping floors"
+  },
+  "badge": {
+    "new": "New",
+    "hot": "Popular",
+    "offer": "Offer"
+  },
+  "product": {
+    "addToCart": "Add to cart",
+    "addNamed": "Add {{name}} to cart",
+    "back": "Back to products",
+    "notFound": "Product not found",
+    "related": "Similar products"
+  },
+  "products": {
+    "title": "Products",
+    "categories": "Departments",
+    "all": "All",
+    "sortLabel": "Sort products",
+    "sort": {
+      "default": "Default order",
+      "asc": "Price: low to high",
+      "desc": "Price: high to low"
+    },
+    "count": "{{count}} products",
+    "noResults": "No matching products",
+    "noResultsHint": "Try a different search or department."
+  },
+  "offers": {
+    "title": "Offers",
+    "subtitle": "Demo offers showing how offers will look on the site.",
+    "demo": "All offers and prices here are demo content, not verified by the store.",
+    "productsTitle": "Products on offer"
+  },
+  "about": {
+    "title": "About the store",
+    "p1": "MARGINFREE (سعر الصافي) is a hypermarket in Tabuk on Old Airport Street, with large shopping floors and many departments.",
+    "p2": "The store carries household and grocery items, kitchen accessories, cleaning products, toys, clothing and stationery, with multiple checkout points. The product list on this site is a demo, not the real inventory.",
+    "a1": "Storefront",
+    "a2": "Inside the store",
+    "a3": "Shelves and products",
+    "a4": "Shopping floors"
+  },
+  "contact": {
+    "title": "Contact us",
+    "address": "Address",
+    "intro": "Follow the store's official accounts for the latest news and offers.",
+    "openProfile": "Open profile",
+    "snapText": "The store's official Snapchat account."
+  },
+  "cart": {
+    "title": "Shopping cart",
+    "openLabel": "Open cart, {{count}} items",
+    "added": "{{name}} added to cart",
+    "removed": "{{name}} removed from cart",
+    "increase": "Increase quantity",
+    "decrease": "Decrease quantity",
+    "removeNamed": "Remove {{name}}",
+    "subtotal": "Subtotal",
+    "total": "Total",
+    "checkout": "Checkout",
+    "demoBanner": "This is a demo cart: no real orders or payments.",
+    "demoMessage": "This is a demo experience. Real orders and payments are not available.",
+    "emptyTitle": "Your cart is empty",
+    "emptyText": "Add products from the demo catalog to try the cart.",
+    "browse": "Browse products",
+    "clear": "Clear cart"
+  },
+  "footer": {
+    "about": "A hypermarket in Tabuk, Old Airport Street. This website is informational with a demo cart.",
+    "links": "Quick links",
+    "visit": "Visit us"
+  },
+  "notFound": {
+    "text": "Page not found."
+  },
+  "meta": {
+    "homeTitle": "MARGINFREE — سعر الصافي | Tabuk Hypermarket",
+    "homeDesc": "MARGINFREE is a hypermarket in Tabuk, Old Airport Street. Browse departments and the demo catalog.",
+    "productsTitle": "Products | MARGINFREE",
+    "productsDesc": "Demo product catalog with search and filtering by department and price.",
+    "offersTitle": "Offers | MARGINFREE",
+    "offersDesc": "Demo offers, not verified by the store.",
+    "aboutTitle": "About | MARGINFREE",
+    "aboutDesc": "Learn about the MARGINFREE hypermarket in Tabuk.",
+    "contactTitle": "Contact | MARGINFREE",
+    "contactDesc": "Store address and official social media accounts.",
+    "cartTitle": "Demo cart | MARGINFREE",
+    "cartDesc": "A demo shopping cart with no real orders or payments.",
+    "notFoundTitle": "Page not found | MARGINFREE"
+  }
+}
